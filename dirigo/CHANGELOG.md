@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.13.2
+
+- Extra beveiliging: de app kan in Home Assistant alleen nog bij de bestanden die hij nodig heeft (AppArmor).
+
 ## 0.13.1
 
 - Dirigo komt voortaan uit de winkel van Millway.

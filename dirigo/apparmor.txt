@@ -1,0 +1,82 @@
+#include <tunables/global>
+
+# AppArmor-profiel van de app. Home Assistant laadt dit bij installeren en bijwerken en zet
+# de eigen slug voor de naam (<hash>_dirigo). Er mag maar één regel met "profile" beginnen.
+# Getest met scripts/test-apparmor.sh (in CI).
+profile dirigo flags=(attach_disconnected,mediate_deleted) {
+  #include <abstractions/base>
+
+  # Opstarten: s6-overlay, bashio en run.sh. Dit deel is niet van buiten bereikbaar.
+  # PocketBase krijgt hieronder een eigen, veel krapper profiel.
+  file,
+  signal (send) set=(kill,term,int,hup,cont),
+  # Stopsignaal van Docker. De afzender heet per host anders (unconfined, runc, crun).
+  signal (receive),
+
+  # Bashio leest de opties via de Supervisor.
+  network inet stream,
+  network inet6 stream,
+  network inet dgram,
+  network inet6 dgram,
+
+  /usr/local/bin/pocketbase cx -> pocketbase,
+
+  profile pocketbase flags=(attach_disconnected,mediate_deleted) {
+    #include <abstractions/base>
+
+    # Stoppen via s6-overlay.
+    signal (receive) peer=*_dirigo,
+
+    # Webserver, mail (SMTP), Socie en DNS.
+    network inet stream,
+    network inet6 stream,
+    network inet dgram,
+    network inet6 dgram,
+
+    # Zichzelf starten mag: dat doet PocketBase na het terugzetten van een back-up.
+    /usr/local/bin/pocketbase mrix,
+
+    # De app zelf: alleen lezen.
+    /opt/app/ r,
+    /opt/app/** r,
+
+    # Database, foto's, bijlagen en back-ups. De rest van /data (options.json met de Socie-key) niet.
+    /data/pb_data/ rw,
+    /data/pb_data/** rwk,
+
+    # Tijdelijke bestanden van uploads en SQLite.
+    /tmp/ r,
+    /tmp/** rwk,
+    /var/tmp/ r,
+    /var/tmp/** rwk,
+
+    # Naam opzoeken, certificaten en bestandstypen.
+    /etc/hosts r,
+    /etc/resolv.conf r,
+    /etc/nsswitch.conf r,
+    /etc/services r,
+    /etc/ssl/ r,
+    /etc/ssl/** r,
+    /etc/ca-certificates/ r,
+    /etc/ca-certificates/** r,
+    /usr/share/ca-certificates/ r,
+    /usr/share/ca-certificates/** r,
+    /etc/mime.types r,
+    /etc/apache2/mime.types r,
+    /etc/apache/mime.types r,
+    /etc/httpd/conf/mime.types r,
+    /usr/share/mime/globs2 r,
+    /usr/local/share/mime/globs2 r,
+
+    # Go bepaalt hiermee geheugen, processors en de wachtrij voor verbindingen.
+    @{PROC}/sys/net/core/somaxconn r,
+    @{PROC}/@{pid}/cgroup r,
+    @{PROC}/@{pid}/mountinfo r,
+    /sys/fs/cgroup/** r,
+
+    # Uitvoer naar het logboek.
+    /dev/tty rw,
+    /dev/console rw,
+    /dev/pts/[0-9]* rw,
+  }
+}
