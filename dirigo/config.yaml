@@ -1,0 +1,26 @@
+# Home Assistant-add-on (app): PocketBase serveert de API én de Angular-PWA uit een image op GHCR.
+# Uitbrengen van een nieuwe versie: zie de releasestappen in de README van de repo Dirigo.
+name: Dirigo
+version: "0.13.1"
+slug: dirigo
+image: ghcr.io/millway-concepts/dirigo
+description: Instrumenten, uitleen en onderhoud voor de muziekvereniging.
+url: https://github.com/millway-concepts/home-assistant-apps
+arch:
+  - aarch64
+  - amd64
+init: false
+startup: application
+boot: auto
+ports:
+  8090/tcp: 8200
+ports_description:
+  8090/tcp: PocketBase API en PWA (proxy via Nginx Proxy Manager)
+# SQLite liever niet kopiëren terwijl het draait: tijdens de back-up stopt de add-on even.
+backup: cold
+options:
+  socie_api_key: ""
+  reminder_days_ahead: 30
+schema:
+  socie_api_key: password
+  reminder_days_ahead: int(1,365)

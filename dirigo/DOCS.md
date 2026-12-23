@@ -1,0 +1,47 @@
+# Dirigo
+
+Instrumentenbeheer voor de muziekvereniging: instrumenten, uitleningen en onderhoud. De app bestaat uit PocketBase met de Dirigo-PWA. (Home Assistant noemt add-ons sinds 2026 "apps".)
+
+De data staat in `/data/pb_data` en gaat mee in de back-ups van Home Assistant (tijdens de back-up stopt de app even).
+
+## Installeren
+
+De image van Dirigo staat privé op `ghcr.io`. Home Assistant heeft daarom eerst een token nodig om hem te mogen downloaden.
+
+1. Maak in GitHub een klassiek token (Personal access token, classic) met alleen het recht `read:packages`. Geef het geen andere rechten.
+2. Voeg in Home Assistant, bij de registries van de app-winkel, een registry toe voor `ghcr.io` met je GitHub-gebruikersnaam en dat token.
+3. Voeg in de app-winkel deze repository toe: `https://github.com/millway-concepts/home-assistant-apps`
+4. Installeer **Dirigo**, vul de opties in en start de app.
+
+Bewaar het token niet in een bestand of chat.
+
+Is het token verlopen of ingetrokken, dan blijft de app gewoon draaien en blijft de data staan. Downloaden mislukt dan wel: bijwerken, opnieuw installeren en terugzetten op een nieuw systeem. Home Assistant gebruikt het token voor alles van `ghcr.io`, dus mogelijk mislukken ook updates van Home Assistant zelf en van andere apps.
+
+Noteer daarom de verloopdatum en vervang het token op tijd bij de registry. Gebruik je Dirigo niet meer, verwijder dan de registry.
+
+## Bijwerken
+
+**Maak vóór elke update een back-up** van Dirigo via de back-ups van Home Assistant. Een update kan de database aanpassen. Terug naar een oudere versie kan daarom alleen door die back-up terug te zetten.
+
+Wat er nieuw is, lees je in de changelog bij de update.
+
+## Opties
+
+| Optie | Betekenis |
+| --- | --- |
+| `socie_api_key` | API-key van de Socie-community. Leeg = geen ledensync. |
+| `reminder_days_ahead` | Zoveel dagen vooruit waarschuwen voor onderhoud (standaard 30). |
+
+## Eerste inrichting
+
+1. Start de app en open het logboek. PocketBase toont een link om de eerste superuser aan te maken; vervang daarin het adres door `http://<ip-van-home-assistant>:8200`.
+2. In het beheer (`/_/`) onder *Settings*:
+   - *Application*: zet de **Application URL** op het publieke adres (gebruikt in mails).
+   - *Mail settings*: vul de SMTP-gegevens en het afzenderadres in (nodig voor inlogcodes en herinneringen).
+   - *Application → User IP proxy headers*: stel `X-Forwarded-For` in, zodat PocketBase het echte IP-adres achter Nginx Proxy Manager ziet.
+3. Draai de eerste ledensync: in het beheer of met `POST /api/app/socie-sync` als superuser.
+4. Geef in de collectie `users` de eerste personen de rol `beheerder` of `bestuur`.
+
+## Nginx Proxy Manager
+
+Proxy host: subdomein → `http://homeassistant:8200`, met Let's Encrypt, Force SSL en HTTP/2.

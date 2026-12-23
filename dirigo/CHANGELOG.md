@@ -1,0 +1,90 @@
+# Changelog
+
+## 0.13.1
+
+- Dirigo komt voortaan uit de winkel van Millway.
+
+## 0.13.0
+
+- De app heet nu Dirigo. In Home Assistant is het een nieuwe app met een eigen, lege database: stop Bandmin voordat je Dirigo start, want ze gebruiken dezelfde poort.
+
+## 0.12.0
+
+- De app heet nu overal Bandmin en heeft een eigen logo, ook op het beginscherm van je telefoon.
+- De herinneringsmail begint voortaan met "Bandmin" in het onderwerp.
+
+## 0.11.0
+
+- Updates komen voortaan vanzelf binnen in Home Assistant.
+
+## 0.10.0
+
+- Bij onderhoud zet je het instrument met een vinkje meteen op "in onderhoud" of weer op "beschikbaar".
+
+## 0.9.0
+
+- Brede stickers met merk, model en serienummer.
+
+## 0.8.0
+
+- Inventarisnummers volgen nu uit de soort instrument, en soorten beheer je zelf.
+
+## 0.7.0
+
+- QR-stickers voor instrumenten afdrukken op A4-stickervellen.
+
+## 0.6.0
+
+- Instrumenten filteren op status, staat, soort en lener.
+
+## 0.5.0
+
+- Gebruikers beheren in de app: rol, herinneringsmail, toegang en wanneer iemand laatst actief was.
+
+## 0.4.1
+
+- Technisch onderhoud.
+
+## 0.4.0
+
+- Nieuwe stijl, met een zijmenu op grotere schermen.
+
+## 0.3.0
+
+- Dashboard met te late uitleningen, gepland onderhoud en instrumenten in slechte staat.
+
+## 0.2.7
+
+- Technisch onderhoud aan de ontwikkelhulpmiddelen.
+
+## 0.2.6
+
+- Technisch onderhoud.
+
+## 0.2.5
+
+- Technisch onderhoud.
+
+## 0.2.4
+
+- Nieuwe versie van de onderliggende database-server.
+
+## 0.2.3
+
+- Technisch onderhoud.
+
+## 0.2.2
+
+- Technisch onderhoud: meer automatische tests.
+
+## 0.2.1
+
+- Nieuwe kleuren in de app.
+
+## 0.2.0
+
+- Vernieuwde schermen die prettiger werken op de telefoon.
+
+## 0.1.0
+
+- Eerste versie: instrumenten, leners, uitleningen en onderhoud bijhouden.
