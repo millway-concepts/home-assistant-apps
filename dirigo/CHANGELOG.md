@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.14.0
+
+- Nieuw: de instrumentenlijst exporteren als CSV-bestand voor Excel. Wat je filtert, komt in het bestand. Ook voor het bestuur.
+
 ## 0.13.2
 
 - Extra beveiliging: de app kan in Home Assistant alleen nog bij de bestanden die hij nodig heeft (AppArmor).
