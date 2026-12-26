@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.17.0
+
+- Nieuw: de inlogmail heeft naast de code een knop om direct in te loggen. Gebruik je Dirigo als app op je telefoon, vul dan de code in: de knop opent de browser.
+- De knop gebruikt de Application URL uit de instellingen van PocketBase. Controleer of daar het publieke adres staat.
+- Deze update past de database aan. Maak eerst een back-up.
+
 ## 0.16.0
 
 - Nieuw: donkere weergave. De app volgt je toestel; met de knop Weergave kies je zelf licht of donker.

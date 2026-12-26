@@ -1,7 +1,7 @@
 # Home Assistant-add-on (app): PocketBase serveert de API én de Angular-PWA uit een image op GHCR.
 # Uitbrengen van een nieuwe versie: zie de releasestappen in de README van de repo Dirigo.
 name: Dirigo
-version: "0.16.0"
+version: "0.17.0"
 slug: dirigo
 image: ghcr.io/millway-concepts/dirigo
 description: Instrumenten, uitleen en onderhoud voor de muziekvereniging.
