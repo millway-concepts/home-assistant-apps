@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.15.0
+
+- Nieuw: de waarde van een instrument, bijvoorbeeld voor de verzekering. Bedragen die na de import in de notities stonden ("Waarde volgens lijst"), staan nu in dit veld.
+- De export heeft een kolom Waarde en zet notities op één regel.
+- Deze update past de database aan. Maak eerst een back-up.
+
 ## 0.14.0
 
 - Nieuw: de instrumentenlijst exporteren als CSV-bestand voor Excel. Wat je filtert, komt in het bestand. Ook voor het bestuur.
