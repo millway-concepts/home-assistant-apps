@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.16.0
+
+- Nieuw: donkere weergave. De app volgt je toestel; met de knop Weergave kies je zelf licht of donker.
+
 ## 0.15.0
 
 - Nieuw: de waarde van een instrument, bijvoorbeeld voor de verzekering. Bedragen die na de import in de notities stonden ("Waarde volgens lijst"), staan nu in dit veld.
