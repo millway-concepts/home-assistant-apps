@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.18.1
+
+- Bij geïmporteerde leningen staat nu ook op de pagina's van het instrument en de lener, en bij het terugnemen, dat de begindatum onbekend is. Daar stond nog de datum van de import.
+
 ## 0.18.0
 
 - Nieuw: Uitleningen laat zien wat er nu is uitgeleend, aan wie en wanneer het terug moet. De leners staan op het tweede tabblad.
