@@ -1,6 +1,6 @@
 # Dirigo
 
-Instrumentenbeheer voor de muziekvereniging: instrumenten, uitleningen en onderhoud. De app bestaat uit PocketBase met de Dirigo-PWA. (Home Assistant noemt add-ons sinds 2026 "apps".)
+Instrumentenbeheer voor de muziekvereniging: instrumenten, uitleningen, onderhoud en meldingen van leden. De app bestaat uit PocketBase met de Dirigo-PWA. (Home Assistant noemt add-ons sinds 2026 "apps".)
 
 De data staat in `/data/pb_data` en gaat mee in de back-ups van Home Assistant (tijdens de back-up stopt de app even).
 
@@ -40,7 +40,7 @@ Wat er nieuw is, lees je in de changelog bij de update.
    - *Mail settings*: vul de SMTP-gegevens en het afzenderadres in (nodig voor inlogcodes en herinneringen). De teksten van de inlogmail en de mail over een nieuw toestel staan in Dirigo zelf; wat je daarvoor in de collectie `users` invult, gebruikt PocketBase alleen als de opmaak van Dirigo mislukt.
    - *Application → User IP proxy headers*: stel `X-Forwarded-For` in, zodat PocketBase het echte IP-adres achter Nginx Proxy Manager ziet.
 3. Draai de eerste ledensync: in het beheer of met `POST /api/app/socie-sync` als superuser.
-4. Elk actief lid uit Socie kan inloggen en ziet alleen de eigen geleende instrumenten. Een rol geeft meer: geef in de collectie `users` de eerste personen de rol `beheerder` (alles beheren) of `bestuur` (alles inzien). Daarna stelt een beheerder rollen in de app in, bij Gebruikers. Ieder lid heeft in Socie een eigen e-mailadres nodig: delen twee leden een adres, dan kan er maar één inloggen.
+4. Elk actief lid uit Socie kan inloggen, ziet alleen de eigen geleende instrumenten en kan daar een probleem voor melden. Een rol geeft meer: geef in de collectie `users` de eerste personen de rol `beheerder` (alles beheren) of `bestuur` (alles inzien). Daarna stelt een beheerder rollen in de app in, bij Gebruikers. Ieder lid heeft in Socie een eigen e-mailadres nodig: delen twee leden een adres, dan kan er maar één inloggen.
 
 ## Nginx Proxy Manager
 

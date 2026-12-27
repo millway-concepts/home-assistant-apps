@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.21.0
+
+- Nieuw: een lid meldt zelf een probleem met een instrument dat het leent, met foto's. De knop staat bij Mijn instrumenten.
+- Onder Mijn meldingen volgt het lid de status en leest het de reactie van de beheerder. Zolang de melding open is, kan het lid haar wijzigen of om intrekking vragen.
+- Beheerders handelen meldingen af onder Instrumenten, bij Meldingen. Ze kunnen er meteen onderhoud bij vastleggen. Het bestuur leest mee.
+- Open meldingen staan ook op het dashboard, bij het instrument en in de dagelijkse mail. Een nieuwe melding of een verzoek om intrekking is reden voor een mail; een melding die al in behandeling is niet.
+- Een instrument of lener met meldingen kan niet worden verwijderd.
+- Deze update past de database aan. Maak eerst een back-up.
+
 ## 0.20.0
 
 Let op: na deze update kan elk actief lid uit Socie inloggen. Een lid ziet alleen de eigen geleende instrumenten.
