@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.22.0
+
+- Nieuw: beheerders kunnen een lening bewerken: begindatum, verwachte terugbrengdatum, voorwaarden, borg en notities. Dat kan bij het instrument, op het tabblad Uitleen, ook als het instrument al terug is.
+- Is bij een geïmporteerde lening de begindatum onbekend, dan vul je hem daar in. Daarna staat hij overal, ook bij het lid.
+
 ## 0.21.0
 
 - Nieuw: een lid meldt zelf een probleem met een instrument dat het leent, met foto's. De knop staat bij Mijn instrumenten.
