@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.19.0
+
+- Nieuw: de mails van Dirigo zijn vernieuwd. Het dagelijkse overzicht linkt naar elk instrument, en de mail over een nieuw toestel is nu in het Nederlands.
+- De teksten van de inlogmail en de mail over een nieuw toestel pas je niet meer aan in het beheer van PocketBase.
+
 ## 0.18.1
 
 - Bij geïmporteerde leningen staat nu ook op de pagina's van het instrument en de lener, en bij het terugnemen, dat de begindatum onbekend is. Daar stond nog de datum van de import.
