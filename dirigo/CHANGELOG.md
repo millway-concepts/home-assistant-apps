@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.18.0
+
+- Nieuw: Uitleningen laat zien wat er nu is uitgeleend, aan wie en wanneer het terug moet. De leners staan op het tweede tabblad.
+- Het menu is ingedeeld in onderdelen. Overzicht en Uitleningen staan onder Instrumenten.
+- "Waarde" heet nu "Huidige waarde", ook in de export.
+
 ## 0.17.0
 
 - Nieuw: de inlogmail heeft naast de code een knop om direct in te loggen. Gebruik je Dirigo als app op je telefoon, vul dan de code in: de knop opent de browser.
