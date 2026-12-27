@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.23.0
+
+- Nieuw: tags, losse labels op een instrument zoals "te koop". Beheerders houden de lijst bij via de knop Tags in de instrumentenlijst en vinken tags aan bij het instrument.
+- Je filtert de instrumentenlijst op een tag, ook voor stickers en de export. De export heeft een kolom Tags.
+- Per tag kies je of het uitleenformulier waarschuwt. Uitlenen kan dan nog steeds.
+- Beheer en bestuur zien de tags, leden niet.
+- Deze update past de database aan. Maak eerst een back-up.
+
 ## 0.22.0
 
 - Nieuw: beheerders kunnen een lening bewerken: begindatum, verwachte terugbrengdatum, voorwaarden, borg en notities. Dat kan bij het instrument, op het tabblad Uitleen, ook als het instrument al terug is.
