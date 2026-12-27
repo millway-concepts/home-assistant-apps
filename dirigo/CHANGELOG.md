@@ -1,5 +1,20 @@
 # Changelog
 
+## 0.20.0
+
+Let op: na deze update kan elk actief lid uit Socie inloggen. Een lid ziet alleen de eigen geleende instrumenten.
+
+Iedereen moet na deze update één keer opnieuw inloggen. Zorg dus dat het versturen van mail werkt.
+
+- Nieuw: Mijn instrumenten laat zien welke instrumenten van de vereniging je in bruikleen hebt, met foto's en afspraken. Beheerders en bestuur vinden het onder Instrumenten.
+- Een lid leest bij de eigen lening de voorwaarden en de borg. Kijk bij lopende leningen na of daar niets staat wat niet voor het lid bedoeld is. Aanpassen kan in de app nog niet, alleen in het beheer van PocketBase.
+- Nieuw: een gebruikersmenu achter je naam (op de telefoon een rondje met je initialen), met Weergave, Uitloggen en het versienummer van de app op je toestel.
+- Scan je als lid de sticker van een instrument dat je zelf leent, dan kom je op Mijn instrumenten. Bij een ander instrument lees je dat het niet op jouw naam staat.
+- In Gebruikers heet "Geen toegang" nu "Lid". De lijst begint met beheer en bestuur; kies "Alle leden" om iemand een rol te geven.
+- De app openen zonder verbinding logt je niet meer uit.
+- De ledensync zet een account niet meer over op iemand anders met hetzelfde e-mailadres.
+- Deze update past de database aan. Maak eerst een back-up.
+
 ## 0.19.0
 
 - Nieuw: de mails van Dirigo zijn vernieuwd. Het dagelijkse overzicht linkt naar elk instrument, en de mail over een nieuw toestel is nu in het Nederlands.
