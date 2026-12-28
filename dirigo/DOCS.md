@@ -36,7 +36,7 @@ Wat er nieuw is, lees je in de changelog bij de update.
 
 1. Start de app en open het logboek. PocketBase toont een link om de eerste superuser aan te maken; vervang daarin het adres door `http://<ip-van-home-assistant>:8200`.
 2. In het beheer (`/_/`) onder *Settings*:
-   - *Application*: zet de **Application URL** op het publieke adres (gebruikt in mails, ook voor de inlogknop).
+   - *Application*: zet de **Application URL** op het publieke `https`-adres (gebruikt in mails, ook voor de inlogknop, en bij het versturen van berichten naar telefoons).
    - *Mail settings*: vul de SMTP-gegevens en het afzenderadres in (nodig voor inlogcodes en herinneringen). De teksten van de inlogmail en de mail over een nieuw toestel staan in Dirigo zelf; wat je daarvoor in de collectie `users` invult, gebruikt PocketBase alleen als de opmaak van Dirigo mislukt.
    - *Application → User IP proxy headers*: stel `X-Forwarded-For` in, zodat PocketBase het echte IP-adres achter Nginx Proxy Manager ziet.
    - Zet de app pas open voor internet als je het beheer hebt afgeschermd, zie [Beheer afschermen](#beheer-afschermen).
@@ -48,6 +48,40 @@ Wat er nieuw is, lees je in de changelog bij de update.
 ### Geen applicatiebeheerder meer?
 
 Verdwijnt de laatste applicatiebeheerder uit Socie, dan schakelt de ledensync dat account uit en meldt dat in het logboek. Open dan het beheer (`/_/`) op je eigen netwerk, zoek in de collectie `users` een actief lid op en geef het bij `manual_roles` de rol `applicatiebeheerder`.
+
+## Berichten op de telefoon
+
+Dirigo kan een bericht sturen naar een telefoon, tablet of computer:
+
+- instrumentbeheerders bij een nieuwe melding en bij een verzoek om een melding in te trekken;
+- een lid als een beheerder reageert op de melding of de status wijzigt.
+
+Over wat je zelf doet, krijg je geen bericht. Een bericht kan ongeveer een minuut op zich laten wachten. Het is een extra: de dagelijkse mail en de schermen in de app blijven zoals ze zijn. Op het vergrendelscherm staan alleen een titel en het instrument (nummer en soort), nooit een naam, omschrijving, reactie of reden.
+
+### Aanzetten
+
+Iedereen doet dit zelf, op elk toestel apart:
+
+1. Open Dirigo en kies in het gebruikersmenu (rechtsboven) **Berichten op dit toestel**.
+2. Tik op **Aanzetten** en geef toestemming als het toestel daarom vraagt.
+3. Tik op **Proefbericht sturen** om te controleren of het aankomt.
+
+Uitzetten kan op hetzelfde scherm. Uitloggen zet de berichten op dat toestel ook uit, net als inloggen door iemand anders. Per persoon werken hoogstens 10 toestellen; komt er een bij, dan vervalt het toestel dat het langst niet is gebruikt.
+
+### iPhone en iPad
+
+Hier werkt het alleen vanaf het beginscherm, met iOS of iPadOS 16.4 of nieuwer:
+
+1. Open Dirigo in Safari en tik op de deelknop.
+2. Kies **Zet op beginscherm**.
+3. Open Dirigo vanaf het beginscherm, log opnieuw in en zet daar de berichten aan.
+
+### Wat de server nodig heeft
+
+- De **Application URL** (zie Eerste inrichting) staat op het publieke `https`-adres.
+- De server kan via `https` naar buiten, naar de pushdiensten van Google (`fcm.googleapis.com`), Apple (`*.push.apple.com`), Mozilla (`*.push.services.mozilla.com`) en Microsoft (`*.notify.windows.com`). Naar andere adressen stuurt Dirigo geen berichten; gebruikt een browser een andere dienst, dan meldt het scherm dat dit toestel geen berichten kan ontvangen.
+
+Blokkeert een toestel berichten, sta ze dan weer toe in de instellingen van het toestel of de browser.
 
 ## Nginx Proxy Manager
 

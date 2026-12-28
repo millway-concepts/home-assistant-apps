@@ -1,5 +1,16 @@
 # Changelog
 
+## 0.28.0
+
+- Nieuw: berichten op je telefoon. Je zet ze per toestel aan in het gebruikersmenu (rechtsboven), bij "Berichten op dit toestel". Met "Proefbericht sturen" zie je of het werkt.
+- Een instrumentbeheerder krijgt een bericht bij een nieuwe melding en bij een verzoek om een melding in te trekken. Een lid krijgt een bericht als een beheerder reageert op de melding of de status wijzigt. Over wat je zelf doet, krijg je niets.
+- Op een iPhone of iPad werkt dit alleen als Dirigo op het beginscherm staat (iOS 16.4 of nieuwer). Open de app daar, log opnieuw in en zet de berichten aan.
+- Een bericht kan ongeveer een minuut op zich laten wachten. Het is een extra: de dagelijkse mail en de schermen in de app blijven zoals ze zijn.
+- Op het vergrendelscherm staan alleen een titel en het instrument (nummer en soort), nooit een naam, omschrijving, reactie of reden.
+- Uitloggen zet de berichten op dat toestel uit. Ook als iemand anders inlogt, gaan ze uit.
+- Voor berichten moet de server naar de pushdiensten van Google, Apple, Mozilla en Microsoft kunnen.
+- Deze update past de database aan. Maak eerst een back-up. Heb je Dirigo nog openstaan, laad de app dan opnieuw.
+
 ## 0.27.1
 
 - Veiliger: de app draait alleen nog eigen scripts en maakt alleen verbinding met de eigen server (Content-Security-Policy).
