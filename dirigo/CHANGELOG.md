@@ -1,5 +1,16 @@
 # Changelog
 
+## 0.25.0
+
+- Nieuw: twee soorten beheerder. De applicatiebeheerder regelt gebruikers, rollen en secties; de instrumentbeheerder regelt instrumenten, leners, uitleningen, onderhoud en meldingen. Bestuur blijft alles van de instrumenten inzien.
+- Rollen zijn te combineren: bij een gebruiker staan vinkjes in plaats van één keuze.
+- Wie nu beheerder is, wordt allebei. Niemand hoeft opnieuw in te loggen.
+- Gebruikers en Secties staan samen onder het nieuwe onderdeel Instellingen. Secties is dus verhuisd uit de instrumentenlijst.
+- Wie alleen applicatiebeheerder is, ziet geen instrumenten, leners of meldingen, behalve de eigen. Geef iemand die dat wel nodig heeft ook de rol Bestuur of Instrumentbeheerder.
+- Een instrumentbeheerder ziet van leden alleen naam en e-mailadres, om ze als lener te koppelen.
+- De laatste applicatiebeheerder is in de app niet weg te halen. Wijs er het liefst twee aan; valt de laatste weg uit Socie, dan staat in DOCS hoe je iemand anders aanwijst.
+- Deze update past de database aan. Maak eerst een back-up. Heb je Dirigo nog openstaan, laad de app dan opnieuw.
+
 ## 0.24.0
 
 - Nieuw: secties die samen instrumenten gebruiken, zoals het slagwerk. Leden van een sectie zien die instrumenten bij Mijn instrumenten en kunnen er een probleem voor melden. Ook na het scannen van de sticker komen ze daar uit.
