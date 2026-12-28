@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.26.0
+
+- Nieuw: onder Instellingen → Vereniging kies je het soort orkest: brassband, fanfare of harmonie.
+- Bij Secties staat de knop "Secties voorstellen". Je vinkt aan welke secties van jullie soort orkest je wilt toevoegen; de rest blijft weg.
+- Een ander soort orkest kiezen verandert alleen de voorstellen. Bestaande secties blijven zoals ze zijn.
+- Een toegevoegde sectie deelt pas instrumenten als je er een Socie-groep aan koppelt, net als bij een sectie die je zelf maakt.
+- Deze update past de database aan. Maak eerst een back-up.
+
 ## 0.25.0
 
 - Nieuw: twee soorten beheerder. De applicatiebeheerder regelt gebruikers, rollen en secties; de instrumentbeheerder regelt instrumenten, leners, uitleningen, onderhoud en meldingen. Bestuur blijft alles van de instrumenten inzien.
