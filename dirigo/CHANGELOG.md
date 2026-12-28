@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.24.0
+
+- Nieuw: secties die samen instrumenten gebruiken, zoals het slagwerk. Leden van een sectie zien die instrumenten bij Mijn instrumenten en kunnen er een probleem voor melden. Ook na het scannen van de sticker komen ze daar uit.
+- Beheerders maken secties aan via de knop Secties in de instrumentenlijst en koppelen ze aan een groep in Socie. Bij het instrument kies je daarna wie het deelt. Wie in de sectie zit, regel je in Socie; een wijziging is binnen een uur zichtbaar.
+- De API-key van Socie heeft hiervoor het recht Groups nodig. Zonder dat recht werkt de ledensync zoals voorheen, maar zijn er geen groepen om te kiezen.
+- Meldt iemand een probleem die nog nooit iets leende, dan komt die persoon vanzelf in de lijst Leners te staan.
+- Bij een lener met meldingen staat nu waarom verwijderen niet kan.
+- Deze update past de database aan. Maak eerst een back-up.
+
 ## 0.23.0
 
 - Nieuw: tags, losse labels op een instrument zoals "te koop". Beheerders houden de lijst bij via de knop Tags in de instrumentenlijst en vinken tags aan bij het instrument.

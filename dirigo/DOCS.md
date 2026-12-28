@@ -29,7 +29,7 @@ Wat er nieuw is, lees je in de changelog bij de update.
 
 | Optie | Betekenis |
 | --- | --- |
-| `socie_api_key` | API-key van de Socie-community. Leeg = geen ledensync. |
+| `socie_api_key` | API-key van de Socie-community, met het recht Members. Voor secties is ook het recht Groups nodig. Leeg = geen ledensync. |
 | `reminder_days_ahead` | Zoveel dagen vooruit waarschuwen voor onderhoud (standaard 30). |
 
 ## Eerste inrichting
@@ -40,7 +40,8 @@ Wat er nieuw is, lees je in de changelog bij de update.
    - *Mail settings*: vul de SMTP-gegevens en het afzenderadres in (nodig voor inlogcodes en herinneringen). De teksten van de inlogmail en de mail over een nieuw toestel staan in Dirigo zelf; wat je daarvoor in de collectie `users` invult, gebruikt PocketBase alleen als de opmaak van Dirigo mislukt.
    - *Application → User IP proxy headers*: stel `X-Forwarded-For` in, zodat PocketBase het echte IP-adres achter Nginx Proxy Manager ziet.
 3. Draai de eerste ledensync: in het beheer of met `POST /api/app/socie-sync` als superuser.
-4. Elk actief lid uit Socie kan inloggen, ziet alleen de eigen geleende instrumenten en kan daar een probleem voor melden. Een rol geeft meer: geef in de collectie `users` de eerste personen de rol `beheerder` (alles beheren) of `bestuur` (alles inzien). Daarna stelt een beheerder rollen in de app in, bij Gebruikers. Ieder lid heeft in Socie een eigen e-mailadres nodig: delen twee leden een adres, dan kan er maar één inloggen.
+4. Elk actief lid uit Socie kan inloggen, ziet de eigen geleende instrumenten en die de eigen sectie deelt, en kan daar een probleem voor melden. Een rol geeft meer: geef in de collectie `users` de eerste personen de rol `beheerder` (alles beheren) of `bestuur` (alles inzien). Daarna stelt een beheerder rollen in de app in, bij Gebruikers. Ieder lid heeft in Socie een eigen e-mailadres nodig: delen twee leden een adres, dan kan er maar één inloggen.
+5. Deelt een sectie instrumenten, zoals het slagwerk? Maak er in Socie een groep voor en zet de leden erin. Na de volgende ledensync (elk uur) maakt een beheerder in de app de sectie aan, via de knop Secties in de instrumentenlijst, en kiest die groep. Kies daarna bij elk instrument onder "Gedeeld door" de sectie.
 
 ## Nginx Proxy Manager
 
