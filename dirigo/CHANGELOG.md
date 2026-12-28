@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.27.1
+
+- Veiliger: de app draait alleen nog eigen scripts en maakt alleen verbinding met de eigen server (Content-Security-Policy).
+- Opgelost: na een update kon de app op een toestel nog een tijd op de oude versie blijven staan. Dit werkt vanaf de eerstvolgende update; bij deze update kan het nog één keer gebeuren.
+- De documentatie beschrijft nu hoe je het beheer van PocketBase afschermt van internet. Controleer of je dat hebt ingesteld.
+
 ## 0.27.0
 
 - Nieuw: de rollen Bestuur en Instrumentbeheerder kunnen uit een Socie-groep komen. Koppel de groep onder Instellingen → Vereniging. Leden van de groep krijgen de rol bij het opslaan; daarna werkt elke ledensync dit bij.

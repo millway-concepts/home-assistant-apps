@@ -39,6 +39,7 @@ Wat er nieuw is, lees je in de changelog bij de update.
    - *Application*: zet de **Application URL** op het publieke adres (gebruikt in mails, ook voor de inlogknop).
    - *Mail settings*: vul de SMTP-gegevens en het afzenderadres in (nodig voor inlogcodes en herinneringen). De teksten van de inlogmail en de mail over een nieuw toestel staan in Dirigo zelf; wat je daarvoor in de collectie `users` invult, gebruikt PocketBase alleen als de opmaak van Dirigo mislukt.
    - *Application → User IP proxy headers*: stel `X-Forwarded-For` in, zodat PocketBase het echte IP-adres achter Nginx Proxy Manager ziet.
+   - Zet de app pas open voor internet als je het beheer hebt afgeschermd, zie [Beheer afschermen](#beheer-afschermen).
 3. Draai de eerste ledensync: in het beheer of met `POST /api/app/socie-sync` als superuser.
 4. Elk actief lid uit Socie kan inloggen, ziet de eigen geleende instrumenten en die de eigen sectie deelt, en kan daar een probleem voor melden. Rollen geven meer en zijn te combineren: `applicatiebeheerder` (gebruikers, rollen, secties en de instellingen onder Vereniging), `instrumentbeheerder` (instrumenten, uitleningen, onderhoud en meldingen) en `bestuur` (de instrumenten inzien). Geef in de collectie `users`, bij `manual_roles`, de eerste persoon zelf een rol, met in elk geval `applicatiebeheerder`. Het veld `roles` rekent Dirigo zelf uit; wijzig je dat, dan krijg je een foutmelding. Daarna stelt een applicatiebeheerder rollen in de app in, bij Instellingen → Gebruikers. Wijs er het liefst twee aan. Ieder lid heeft in Socie een eigen e-mailadres nodig: delen twee leden een adres, dan kan er maar één inloggen.
 5. Deelt een sectie instrumenten, zoals het slagwerk? Maak er in Socie een groep voor en zet de leden erin. Na de volgende ledensync (elk uur) maakt een applicatiebeheerder in de app de sectie aan, bij Instellingen → Secties, en kiest die groep. Dirigo kan ook secties voorstellen die bij jullie soort orkest horen; dat soort kies je bij Instellingen → Vereniging. Een instrumentbeheerder kiest daarna bij elk instrument onder "Gedeeld door" de sectie.
@@ -51,3 +52,26 @@ Verdwijnt de laatste applicatiebeheerder uit Socie, dan schakelt de ledensync da
 ## Nginx Proxy Manager
 
 Proxy host: subdomein → `http://homeassistant:8200`, met Let's Encrypt, Force SSL en HTTP/2.
+
+### Beheer afschermen
+
+Het beheer van PocketBase hoort niet op internet. Gebruik het alleen op je eigen netwerk, via `http://<ip-van-home-assistant>:8200/_/`, en scherm het op twee manieren af.
+
+1. **Blokkeer het op het publieke adres.** Zet in Nginx Proxy Manager bij de proxy host, op het tabblad met de eigen Nginx-configuratie (*Advanced*):
+
+   ```nginx
+   # PocketBase-beheer alleen via het eigen netwerk (poort 8200)
+   location ^~ /_/ { return 404; }
+   location = /_ { return 404; }
+   location ~* ^/api/collections/(_superusers|pbc_3142635823)(/|$) { return 404; }
+   ```
+
+   `pbc_3142635823` is het vaste id van de collectie `_superusers`; de API werkt daar ook mee. Hoofdletters maken voor de API niet uit, vandaar `~*`.
+2. **Beperk superusers tot je eigen netwerk.** Vul in het beheer onder *Settings → Application → Superuser IPs* het adres of subnet van je eigen netwerk in, bijvoorbeeld `192.168.1.0/24`. Doe dit vanaf je eigen netwerk en controleer dat het adres dat PocketBase achter *(you)* toont erbinnen valt, anders sluit je jezelf buiten. Stel eerst `X-Forwarded-For` in (zie [Eerste inrichting](#eerste-inrichting)) en laat daar *Use rightmost IP* staan. Verandert je netwerk, pas dan eerst deze lijst aan.
+
+Controleer daarna de blokkade, het liefst van buiten je eigen netwerk (bijvoorbeeld via de hotspot van je telefoon). Deze adressen horen alle vier 404 te geven, terwijl de app zelf gewoon opent:
+
+- `https://<publiek-adres>/_/`
+- `https://<publiek-adres>/api/collections/_superusers/auth-methods`
+- `https://<publiek-adres>/api/collections/_SUPERUSERS/auth-methods`
+- `https://<publiek-adres>/api/collections/pbc_3142635823/auth-methods`
