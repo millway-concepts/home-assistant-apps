@@ -1,5 +1,18 @@
 # Changelog
 
+## 0.27.0
+
+- Nieuw: de rollen Bestuur en Instrumentbeheerder kunnen uit een Socie-groep komen. Koppel de groep onder Instellingen → Vereniging. Leden van de groep krijgen de rol bij het opslaan; daarna werkt elke ledensync dit bij.
+- Wie de groep verlaat, raakt de rol kwijt, tenzij die ook met de hand is gegeven.
+- Houdt iemand zo geen rol voor de instrumenten over, dan gaat het vinkje voor herinneringen uit; komt de rol terug, dan moet je het opnieuw aanzetten.
+- Bestaande rollen blijven met de hand gegeven rollen; niemand verliest iets. Wil je dat de groep het overneemt, haal dan na het koppelen het vinkje weg bij Gebruikers. Je eigen vinkje haalt een andere applicatiebeheerder weg.
+- Applicatiebeheerder komt nooit uit een groep: die rol geef je per persoon.
+- De API-key van Socie heeft hiervoor het recht Groups nodig.
+- Nieuw: onder Instellingen → Vereniging stel je de naam van het orkest in en kun je een logo kiezen (PNG, JPEG of WebP, hoogstens 2 MB).
+- De naam staat in het menu, op het inlogscherm, op de stickers en in de mails. Het logo staat in het menu en op het inlogscherm. Naam en logo zijn ook zonder inloggen te zien.
+- Wijs je de eerste applicatiebeheerder aan in het PocketBase-beheer, of herstel je daar een rol, gebruik dan het veld `manual_roles` in plaats van `roles`.
+- Deze update past de database aan. Maak eerst een back-up. Heb je Dirigo nog openstaan, laad de app dan opnieuw.
+
 ## 0.26.0
 
 - Nieuw: onder Instellingen → Vereniging kies je het soort orkest: brassband, fanfare of harmonie.

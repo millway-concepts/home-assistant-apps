@@ -29,7 +29,7 @@ Wat er nieuw is, lees je in de changelog bij de update.
 
 | Optie | Betekenis |
 | --- | --- |
-| `socie_api_key` | API-key van de Socie-community, met het recht Members. Voor secties is ook het recht Groups nodig. Leeg = geen ledensync. |
+| `socie_api_key` | API-key van de Socie-community, met het recht Members. Voor secties en voor rollen uit Socie-groepen is ook het recht Groups nodig. Leeg = geen ledensync. |
 | `reminder_days_ahead` | Zoveel dagen vooruit waarschuwen voor onderhoud (standaard 30). |
 
 ## Eerste inrichting
@@ -40,12 +40,13 @@ Wat er nieuw is, lees je in de changelog bij de update.
    - *Mail settings*: vul de SMTP-gegevens en het afzenderadres in (nodig voor inlogcodes en herinneringen). De teksten van de inlogmail en de mail over een nieuw toestel staan in Dirigo zelf; wat je daarvoor in de collectie `users` invult, gebruikt PocketBase alleen als de opmaak van Dirigo mislukt.
    - *Application → User IP proxy headers*: stel `X-Forwarded-For` in, zodat PocketBase het echte IP-adres achter Nginx Proxy Manager ziet.
 3. Draai de eerste ledensync: in het beheer of met `POST /api/app/socie-sync` als superuser.
-4. Elk actief lid uit Socie kan inloggen, ziet de eigen geleende instrumenten en die de eigen sectie deelt, en kan daar een probleem voor melden. Rollen geven meer en zijn te combineren: `applicatiebeheerder` (gebruikers, rollen, secties en het soort orkest), `instrumentbeheerder` (instrumenten, uitleningen, onderhoud en meldingen) en `bestuur` (de instrumenten inzien). Geef in de collectie `users`, bij `roles`, de eerste persoon zelf een rol, met in elk geval `applicatiebeheerder`. Daarna stelt een applicatiebeheerder rollen in de app in, bij Instellingen → Gebruikers. Wijs er het liefst twee aan. Ieder lid heeft in Socie een eigen e-mailadres nodig: delen twee leden een adres, dan kan er maar één inloggen.
+4. Elk actief lid uit Socie kan inloggen, ziet de eigen geleende instrumenten en die de eigen sectie deelt, en kan daar een probleem voor melden. Rollen geven meer en zijn te combineren: `applicatiebeheerder` (gebruikers, rollen, secties en de instellingen onder Vereniging), `instrumentbeheerder` (instrumenten, uitleningen, onderhoud en meldingen) en `bestuur` (de instrumenten inzien). Geef in de collectie `users`, bij `manual_roles`, de eerste persoon zelf een rol, met in elk geval `applicatiebeheerder`. Het veld `roles` rekent Dirigo zelf uit; wijzig je dat, dan krijg je een foutmelding. Daarna stelt een applicatiebeheerder rollen in de app in, bij Instellingen → Gebruikers. Wijs er het liefst twee aan. Ieder lid heeft in Socie een eigen e-mailadres nodig: delen twee leden een adres, dan kan er maar één inloggen.
 5. Deelt een sectie instrumenten, zoals het slagwerk? Maak er in Socie een groep voor en zet de leden erin. Na de volgende ledensync (elk uur) maakt een applicatiebeheerder in de app de sectie aan, bij Instellingen → Secties, en kiest die groep. Dirigo kan ook secties voorstellen die bij jullie soort orkest horen; dat soort kies je bij Instellingen → Vereniging. Een instrumentbeheerder kiest daarna bij elk instrument onder "Gedeeld door" de sectie.
+6. Stel bij Instellingen → Vereniging de naam van het orkest in en kies eventueel een logo. Zijn het bestuur of de instrumentencommissie ook groepen in Socie, koppel die daar dan aan de rol Bestuur of Instrumentbeheerder. Leden van de groep krijgen de rol, en verliezen die als ze de groep verlaten. Een rol die je met de hand hebt gegeven, blijft. Houdt iemand daardoor geen rol voor de instrumenten over, dan gaat het vinkje voor herinneringen uit; komt de rol terug, dan moet je het opnieuw aanzetten. Applicatiebeheerder komt nooit uit een groep.
 
 ### Geen applicatiebeheerder meer?
 
-Verdwijnt de laatste applicatiebeheerder uit Socie, dan schakelt de ledensync dat account uit en meldt dat in het logboek. Open dan het beheer (`/_/`) op je eigen netwerk, zoek in de collectie `users` een actief lid op en geef het bij `roles` de rol `applicatiebeheerder`.
+Verdwijnt de laatste applicatiebeheerder uit Socie, dan schakelt de ledensync dat account uit en meldt dat in het logboek. Open dan het beheer (`/_/`) op je eigen netwerk, zoek in de collectie `users` een actief lid op en geef het bij `manual_roles` de rol `applicatiebeheerder`.
 
 ## Nginx Proxy Manager
 
