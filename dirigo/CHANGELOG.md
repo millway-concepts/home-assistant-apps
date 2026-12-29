@@ -1,5 +1,18 @@
 # Changelog
 
+## 0.30.2
+
+- Opgelost: bij een stuk met meer dan twintig pdf's werden de laatste bestanden geweigerd met "Too Many Requests". Dirigo wacht nu even en gaat dan vanzelf verder.
+- Een extra stem bij een pdf haal je weer weg met het kruisje. De knop die de hele pdf uit de lijst haalt, heet nu "Bestand weghalen".
+- Componist, arrangeur en uitgever krijgen suggesties uit wat je eerder hebt ingevuld.
+- De stem Sopraancornet heet nu Es-cornet, en Slagwerk 3 is erbij gekomen. Had je de lijst al aangepast, dan blijven je eigen namen staan. Bestandsnamen als "Soprano Cornet" en "Eb Cornet" worden als Es-cornet herkend.
+- Deze update past de database aan. Maak eerst een back-up. Heb je Dirigo nog openstaan, laad de app dan opnieuw.
+
+## 0.30.1
+
+- Bij Instellingen → Vereniging koppel je nu ook een Socie-groep aan de rol Bladmuziekbeheerder. Leden van de groep krijgen de rol, en verliezen die als ze de groep verlaten. Wie de rol met de hand heeft gekregen, houdt die.
+- Deze update past de database aan. Maak eerst een back-up. Heb je Dirigo nog openstaan, laad de app dan opnieuw.
+
 ## 0.30.0
 
 - Nieuw: Bladmuziek, een archief met al jullie stukken. Per stuk bewaar je de partituur en de partijen als pdf, en je zoekt op titel, componist, arrangeur of kastnummer. Accenten maken geen verschil: "dvorak" vindt ook Dvořák.
