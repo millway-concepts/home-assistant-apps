@@ -83,6 +83,29 @@ Hier werkt het alleen vanaf het beginscherm, met iOS of iPadOS 16.4 of nieuwer:
 
 Blokkeert een toestel berichten, sta ze dan weer toe in de instellingen van het toestel of de browser.
 
+## Rapportages
+
+Instrumentbeheerders en bestuur vinden onder Instrumenten → **Rapportages** vaste rapporten:
+
+| Groep | Rapporten |
+| --- | --- |
+| Overzicht | Jaaroverzicht, Ontbrekende gegevens |
+| Bezit | Aantal per soort, Waarde en verzekering, Leeftijd en vervanging, Aangekocht en afgevoerd, Inventarislijst per plek |
+| Uitlening | Wie heeft wat, Leningen per jaar, Niet gebruikt, Afspraken, Achteruitgang |
+| Onderhoud en meldingen | Gepland onderhoud, Zonder planning, Onderhoudskosten, Meldingen |
+
+Bij een rapport over een periode kies je bovenaan het jaar; bij Gepland onderhoud ook de komende 12 maanden. Met **Afdrukken** druk je het rapport af via de browser, met **Exporteren** bewaar je een tabel als CSV.
+
+De Inventarislijst per plek, Wie heeft wat en Afspraken bevatten namen van leners en zijn alleen voor intern gebruik. Let daar ook op bij het doorsturen van een afdruk of bestand.
+
+### Zo tellen de cijfers
+
+- Wat niet is ingevuld, is onbekend en telt niet als nul. Bij een waarde, kosten of bouwjaar betekent 0 ook onbekend. Onder een tabel staat hoeveel er ontbreekt; Ontbrekende gegevens laat zien waar je kunt aanvullen.
+- Afgevoerde instrumenten tellen niet mee in de cijfers over vandaag (behalve bij een ontbrekende afvoerdatum). In de cijfers over een jaar zie je ze wel terug.
+- Kies je bij een instrument de status Afgevoerd, dan vul je een **Afvoerdatum** (standaard vandaag) en eventueel een **Reden** in. Instrumenten die al waren afgevoerd, houden een lege datum tot je die invult. Vul de echte datum in, of laat hem leeg als je die niet weet: een geraden datum kan de cijfers van een voorbij jaar veranderen.
+- De stand aan het eind van een jaar (bezit, waarde en staat) komt uit wat Dirigo bij elke wijziging bewaart. Van jaren die vóór versie 0.29.0 zijn afgelopen, is die stand er niet. De stand op 31 december is wat op die dag was ingevuld. Vul waarde en staat dus in vóór het jaar om is: later invullen verandert dat jaar niet meer.
+- Dirigo kent per instrument één volgende onderhoudsdatum. Een tweede beurt in dezelfde periode staat dus niet bij Gepland onderhoud. De geschatte kosten komen uit eerder onderhoud.
+
 ## Nginx Proxy Manager
 
 Proxy host: subdomein → `http://homeassistant:8200`, met Let's Encrypt, Force SSL en HTTP/2.

@@ -1,5 +1,16 @@
 # Changelog
 
+## 0.29.0
+
+- Nieuw: Rapportages, in het menu onder Instrumenten, voor instrumentbeheerders en bestuur. Zestien vaste rapporten over bezit, uitlening, onderhoud en meldingen, waaronder een jaaroverzicht voor de vergadering.
+- Elk rapport kun je afdrukken, en elke tabel exporteren als CSV.
+- De inventarislijst per plek, Wie heeft wat en Afspraken bevatten namen van leners en zijn alleen voor intern gebruik. In de andere rapporten staan geen namen van leners.
+- Wat onbekend is, telt niet als nul: bij totalen en gemiddelden staat hoeveel er ontbreekt. Het rapport Ontbrekende gegevens laat zien wat je nog kunt aanvullen.
+- Nieuw: bij een afgevoerd instrument vul je een afvoerdatum en eventueel een reden in. Instrumenten die al waren afgevoerd, geef je zelf een afvoerdatum; tot dan staan ze bij Ontbrekende gegevens.
+- Dirigo bewaart vanaf nu het verloop van waarde, staat, status en eigendom, en het moment waarop een melding wordt gesloten. Cijfers over de stand aan het eind van een jaar zijn er dus alleen vanaf deze versie, en van eerder gesloten meldingen is de doorlooptijd onbekend.
+- Het dashboard en de dagelijkse mail rekenen nu met de Nederlandse datum. Vlak na middernacht telde nog de vorige dag.
+- Deze update past de database aan. Maak eerst een back-up. Heb je Dirigo nog openstaan, laad de app dan opnieuw.
+
 ## 0.28.0
 
 - Nieuw: berichten op je telefoon. Je zet ze per toestel aan in het gebruikersmenu (rechtsboven), bij "Berichten op dit toestel". Met "Proefbericht sturen" zie je of het werkt.
