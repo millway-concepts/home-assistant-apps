@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.29.1
+
+- Opgelost: bij uitlenen en bij onderhoud deed de knop Opslaan of Uitlenen niets meer als een datum was geweigerd en je daarna de andere datum verbeterde.
+
 ## 0.29.0
 
 - Nieuw: Rapportages, in het menu onder Instrumenten, voor instrumentbeheerders en bestuur. Zestien vaste rapporten over bezit, uitlening, onderhoud en meldingen, waaronder een jaaroverzicht voor de vergadering.
