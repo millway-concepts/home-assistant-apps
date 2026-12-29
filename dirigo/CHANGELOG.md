@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.30.3
+
+- Een afgedrukt rapport heeft nu een kop met het logo en de naam van de vereniging. Rechtsboven staan Dirigo en de afdrukdatum. Zonder eigen logo staat er het Dirigo-icoon.
+
 ## 0.30.2
 
 - Opgelost: bij een stuk met meer dan twintig pdf's werden de laatste bestanden geweigerd met "Too Many Requests". Dirigo wacht nu even en gaat dan vanzelf verder.

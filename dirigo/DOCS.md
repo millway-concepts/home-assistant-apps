@@ -94,7 +94,7 @@ Instrumentbeheerders en bestuur vinden onder Instrumenten → **Rapportages** va
 | Uitlening | Wie heeft wat, Leningen per jaar, Niet gebruikt, Afspraken, Achteruitgang |
 | Onderhoud en meldingen | Gepland onderhoud, Zonder planning, Onderhoudskosten, Meldingen |
 
-Bij een rapport over een periode kies je bovenaan het jaar; bij Gepland onderhoud ook de komende 12 maanden. Met **Afdrukken** druk je het rapport af via de browser, met **Exporteren** bewaar je een tabel als CSV.
+Bij een rapport over een periode kies je bovenaan het jaar; bij Gepland onderhoud ook de komende 12 maanden. Met **Afdrukken** druk je het rapport af via de browser of bewaar je het als pdf, met een kop met het logo en de naam uit Instellingen → Vereniging. Met **Exporteren** bewaar je een tabel als CSV.
 
 De Inventarislijst per plek, Wie heeft wat en Afspraken bevatten namen van leners en zijn alleen voor intern gebruik. Let daar ook op bij het doorsturen van een afdruk of bestand.
 
