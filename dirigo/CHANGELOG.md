@@ -1,5 +1,17 @@
 # Changelog
 
+## 0.30.0
+
+- Nieuw: Bladmuziek, een archief met al jullie stukken. Per stuk bewaar je de partituur en de partijen als pdf, en je zoekt op titel, componist, arrangeur of kastnummer. Accenten maken geen verschil: "dvorak" vindt ook Dvořák.
+- Nieuwe rol: Bladmuziekbeheerder. Een applicatiebeheerder geeft die bij Instellingen → Gebruikers. De rol geeft geen inzage in instrumenten, leners of meldingen; het bestuur kan de bladmuziek inzien.
+- Je voegt meer pdf's tegelijk toe (hoogstens 20 MB per bestand). Dirigo leest de stem uit de bestandsnaam, ook uit Engelse namen zoals "2nd Cornet"; bij twijfel kies je zelf.
+- Een heel stuk toevoegen kan ook in één keer, met een zip of losse pdf's: kies bij Bladmuziek "Uit zip of pdf's". Dirigo stelt de titel voor en vult per bestand de stem in; jij controleert en slaat op.
+- De lijst met stemmen begint met die van een brassband. Je past hem aan met de knop Stemmen.
+- Leden zien hier nog niets van. Dat volgt in een latere versie.
+- De pdf's gaan mee in de back-up. Die wordt dus groter en duurt langer, en de app staat tijdens de back-up stil. Kijk vóór het vullen hoeveel ruimte er vrij is.
+- Foto's bij een melding openen nu ook als de telefoon tussendoor vergrendeld was.
+- Deze update past de database aan. Maak eerst een back-up. Heb je Dirigo nog openstaan, laad de app dan opnieuw.
+
 ## 0.29.1
 
 - Opgelost: bij uitlenen en bij onderhoud deed de knop Opslaan of Uitlenen niets meer als een datum was geweigerd en je daarna de andere datum verbeterde.
