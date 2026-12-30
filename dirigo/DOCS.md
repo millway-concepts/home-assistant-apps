@@ -41,7 +41,7 @@ Wat er nieuw is, lees je in de changelog bij de update.
    - *Application → User IP proxy headers*: stel `X-Forwarded-For` in, zodat PocketBase het echte IP-adres achter Nginx Proxy Manager ziet.
    - Zet de app pas open voor internet als je het beheer hebt afgeschermd, zie [Beheer afschermen](#beheer-afschermen).
 3. Draai de eerste ledensync: in het beheer of met `POST /api/app/socie-sync` als superuser.
-4. Elk actief lid uit Socie kan inloggen, ziet de eigen geleende instrumenten en die de eigen sectie deelt, en kan daar een probleem voor melden. Rollen geven meer en zijn te combineren: `applicatiebeheerder` (gebruikers, rollen, secties en de instellingen onder Vereniging), `instrumentbeheerder` (instrumenten, uitleningen, onderhoud en meldingen), `bladmuziekbeheerder` (stukken, partijen en stemmen) en `bestuur` (de instrumenten en de bladmuziek inzien). Geef in de collectie `users`, bij `manual_roles`, de eerste persoon zelf een rol, met in elk geval `applicatiebeheerder`. Het veld `roles` rekent Dirigo zelf uit; wijzig je dat, dan krijg je een foutmelding. Daarna stelt een applicatiebeheerder rollen in de app in, bij Instellingen → Gebruikers. Wijs er het liefst twee aan. Ieder lid heeft in Socie een eigen e-mailadres nodig: delen twee leden een adres, dan kan er maar één inloggen.
+4. Elk actief lid uit Socie kan inloggen, ziet de eigen geleende instrumenten en die de eigen sectie deelt, kan daar een probleem voor melden en ziet bij Mijn muziek het huidige programma. Rollen geven meer en zijn te combineren: `applicatiebeheerder` (gebruikers, rollen, secties en de instellingen onder Vereniging), `instrumentbeheerder` (instrumenten, uitleningen, onderhoud en meldingen), `bladmuziekbeheerder` (stukken, partijen, programma's en stemmen) en `bestuur` (de instrumenten en de bladmuziek inzien). Geef in de collectie `users`, bij `manual_roles`, de eerste persoon zelf een rol, met in elk geval `applicatiebeheerder`. Het veld `roles` rekent Dirigo zelf uit; wijzig je dat, dan krijg je een foutmelding. Daarna stelt een applicatiebeheerder rollen in de app in, bij Instellingen → Gebruikers. Wijs er het liefst twee aan. Ieder lid heeft in Socie een eigen e-mailadres nodig: delen twee leden een adres, dan kan er maar één inloggen.
 5. Deelt een sectie instrumenten, zoals het slagwerk? Maak er in Socie een groep voor en zet de leden erin. Na de volgende ledensync (elk uur) maakt een applicatiebeheerder in de app de sectie aan, bij Instellingen → Secties, en kiest die groep. Dirigo kan ook secties voorstellen die bij jullie soort orkest horen; dat soort kies je bij Instellingen → Vereniging. Een instrumentbeheerder kiest daarna bij elk instrument onder "Gedeeld door" de sectie.
 6. Stel bij Instellingen → Vereniging de naam van het orkest in en kies eventueel een logo. Zijn het bestuur, de instrumentencommissie of de beheerders van de bladmuziek ook groepen in Socie, koppel die daar dan aan de rol Bestuur, Instrumentbeheerder of Bladmuziekbeheerder. Leden van de groep krijgen de rol, en verliezen die als ze de groep verlaten. Een rol die je met de hand hebt gegeven, blijft. Houdt iemand daardoor geen rol voor de instrumenten over, dan gaat het vinkje voor herinneringen uit; komt de rol terug, dan moet je het opnieuw aanzetten. Applicatiebeheerder komt nooit uit een groep.
 
@@ -108,10 +108,10 @@ De Inventarislijst per plek, Wie heeft wat en Afspraken bevatten namen van lener
 
 ## Bladmuziek
 
-Een bladmuziekbeheerder legt hier alle stukken vast, met de partituur en de partijen als pdf. Het bestuur kan zoeken en openen. Leden zien dit onderdeel nog niet.
+Een bladmuziekbeheerder legt hier alle stukken vast, met de partituur en de partijen als pdf. Het bestuur kan zoeken en openen. Leden zien bij Mijn muziek de stukken uit het huidige programma, zie [Programma's en leden](#programmas-en-leden).
 
 1. Geef iemand de rol **Bladmuziekbeheerder**, bij Instellingen → Gebruikers, of koppel een Socie-groep aan die rol bij Instellingen → Vereniging.
-2. Loop bij Bladmuziek → **Stemmen** de lijst na. Die begint met de stemmen van een brassband; de volgorde bepaalt hoe de partijen bij een stuk staan. Een stem die in gebruik is, kun je niet verwijderen.
+2. Loop bij Instellingen → **Stemmen** de lijst na. Die begint met de stemmen van een brassband; de volgorde bepaalt hoe de partijen bij een stuk staan. Een stem die in gebruik is, kun je niet verwijderen.
 3. Kies **Nieuw stuk**. Alleen de titel is verplicht. Bij componist, arrangeur en uitgever stelt Dirigo namen voor die je eerder hebt ingevuld.
 4. Kies meer pdf's tegelijk, hoogstens 20 MB per bestand. Dirigo stelt een stem voor op basis van de bestandsnaam. Controleer die: een verkeerde stem herstel je door het bestand te verwijderen en opnieuw toe te voegen. Eén pdf kan voor meer stemmen zijn, zoals slagwerk 1 en 2 samen.
 
@@ -123,13 +123,30 @@ Sneller gaat het met een zip: kies bij Bladmuziek **Uit zip of pdf's** en dan ee
 
 Bij veel bestanden wacht Dirigo af en toe een paar tellen op de server en gaat dan vanzelf verder. Mislukt een bestand, dan blijft alleen dat bestand in de lijst staan en kun je het opnieuw proberen.
 
+### Programma's en leden
+
+1. Kies bij Instellingen → **Stemmen** bij elke stem de sectie. Leden zien dan vanzelf de partijen van hun eigen sectie bovenaan. Dat werkt voor secties die aan een Socie-groep zijn gekoppeld, bij Instellingen → Secties.
+2. Speelt iemand een vaste stem, kies die dan bij Instellingen → **Stemmen per lid**. Die gaat voor de sectie. Het vinkje "Zonder eigen partij" laat zien wie nog geen sectie of stem heeft; zo iemand ziet alle partijen.
+3. Maak bij Bladmuziek → **Programma's** een programma en zet de stukken op volgorde. Een nieuw programma is een concept en dat zien leden nooit. Zet je het op Huidig, dan staat het meteen bij Mijn muziek. Er mogen meer programma's tegelijk huidig zijn.
+4. Na het concert zet je het programma op Afgelopen.
+
+Een applicatiebeheerder kiest bij Instellingen → Vereniging, onder Bladmuziek, wat leden zien:
+
+- **Alleen het huidige programma:** zo begint het.
+- **Alle programma's:** ook de afgelopen programma's.
+- **Het hele archief:** alle stukken met bestanden, ook als ze in geen programma staan of alleen in een concept.
+
+Een wijziging geldt meteen, ook voor een bewaarde link van een pdf. Een pdf die al op een toestel is opgeslagen, blijft daar staan. Leden zien geen kastnummer, uitgever en notities.
+
+Je kunt het adres van een stuk in de WhatsApp-groep plakken. Een lid komt dan, na inloggen, uit bij de eigen partij van dat stuk.
+
 ### Ruimte en back-up
 
 De pdf's staan bij de rest van de data en gaan mee in elke back-up. De app staat stil zolang de back-up duurt. Kijk daarom vóór het vullen hoeveel ruimte er vrij is, en daarna hoe lang een back-up duurt.
 
 ### Auteursrecht
 
-Dirigo controleert niet of jullie de muziek mogen kopiëren of delen. Dat regelt de vereniging zelf met de uitgever.
+Dirigo controleert niet of jullie de muziek mogen kopiëren of delen. Dat regelt de vereniging zelf met de uitgever. Let daar vooral op als je leden meer laat zien dan het huidige programma.
 
 ## Nginx Proxy Manager
 

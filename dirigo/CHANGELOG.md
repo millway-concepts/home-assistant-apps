@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.31.0
+
+- Nieuw voor leden: **Mijn muziek**. Daar staat het huidige programma, met de eigen partij bovenaan als knop. De andere partijen en de partituur staan er ingeklapt onder.
+- Nieuw bij Bladmuziek: **Programma's**. Zet stukken op volgorde voor een concert of repetitieperiode. Een programma is concept, huidig of afgelopen; leden zien een concept nooit.
+- De eigen partij volgt uit de sectie van een lid. Kies daarvoor één keer per stem de sectie, bij Instellingen → Stemmen. Speelt iemand een vaste stem, dan kies je die bij Instellingen → Stemmen per lid.
+- Bij Instellingen → Vereniging kiest een applicatiebeheerder wat leden zien: alleen het huidige programma, alle programma's of het hele archief. Het begint op alleen het huidige programma.
+- Alle instellingen staan nu bij elkaar in het menu onder **Instellingen**. Ook Instrumentsoorten, Instrumenttags en Stemmen vind je daar; de knoppen in de onderdelen zelf zijn weg. Je ziet alleen de instellingen die bij je rol horen.
+- De link van een stuk kun je delen: een lid komt uit bij de eigen weergave van dat stuk, als het zichtbaar is.
+- Een stuk dat in een programma staat en een stem die bij een lid is gekozen, kun je niet verwijderen.
+
 ## 0.30.3
 
 - Een afgedrukt rapport heeft nu een kop met het logo en de naam van de vereniging. Rechtsboven staan Dirigo en de afdrukdatum. Zonder eigen logo staat er het Dirigo-icoon.
