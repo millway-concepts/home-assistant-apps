@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.32.0
+
+- De stem van een opgeslagen partij kun je nu wijzigen: tik bij het stuk op het potlood. Verwijderen en opnieuw toevoegen hoeft niet meer.
+- Bij het toevoegen van bestanden staan de partijen zonder herkende stem bovenaan, met een gekleurde rand. Onderaan staat waarom Opslaan nog niet kan, met een knop naar het eerste bestand zonder stem.
+- Dirigo herkent meer slagwerk in bestandsnamen: Percussion, Vibraphone, Xylophone, Tubular Bells en Drum Kit. Dat werkt als je stemmen Percussie (of Slagwerk), Vibrafoon, Xylofoon, Buisklokken en Drum kit heten.
+- Dirigo herkent nu ook één pdf voor meer stemmen, zoals `Solo Cornet 1,2,3`, `Percussion 1-3` en `Solo Cornet 4 & Repiano`. Staat er geen nummer bij, zoals `Percussion`, en heten je stemmen Percussie 1, 2 en 3, dan stelt Dirigo ze allemaal voor.
+- Eén stem mag bij meer bestanden van een stuk horen. Dat kon al, maar de gele melding leek dat te verbieden; er staat nu dat je gewoon kunt opslaan.
+- De stem van een lid stel je nu ook in bij Instellingen → Gebruikers, op de pagina van die persoon. Daarvoor heb je ook de rol Bladmuziekbeheerder nodig.
+- Bij Instellingen → Secties klik je door naar de leden van een sectie.
+
 ## 0.31.0
 
 - Nieuw voor leden: **Mijn muziek**. Daar staat het huidige programma, met de eigen partij bovenaan als knop. De andere partijen en de partituur staan er ingeklapt onder.

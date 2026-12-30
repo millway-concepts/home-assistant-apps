@@ -113,7 +113,7 @@ Een bladmuziekbeheerder legt hier alle stukken vast, met de partituur en de part
 1. Geef iemand de rol **Bladmuziekbeheerder**, bij Instellingen → Gebruikers, of koppel een Socie-groep aan die rol bij Instellingen → Vereniging.
 2. Loop bij Instellingen → **Stemmen** de lijst na. Die begint met de stemmen van een brassband; de volgorde bepaalt hoe de partijen bij een stuk staan. Een stem die in gebruik is, kun je niet verwijderen.
 3. Kies **Nieuw stuk**. Alleen de titel is verplicht. Bij componist, arrangeur en uitgever stelt Dirigo namen voor die je eerder hebt ingevuld.
-4. Kies meer pdf's tegelijk, hoogstens 20 MB per bestand. Dirigo stelt een stem voor op basis van de bestandsnaam. Controleer die: een verkeerde stem herstel je door het bestand te verwijderen en opnieuw toe te voegen. Eén pdf kan voor meer stemmen zijn, zoals slagwerk 1 en 2 samen.
+4. Kies meer pdf's tegelijk, hoogstens 20 MB per bestand. Dirigo stelt een stem voor op basis van de bestandsnaam. Bestanden zonder herkende stem staan bovenaan; opslaan kan pas als elk bestand een stem heeft. Een verkeerde stem herstel je later met het potlood bij het stuk. Eén pdf kan voor meer stemmen zijn, zoals slagwerk 1 en 2 samen. Dirigo haalt dat uit namen als `Solo Cornet 4 & Repiano.pdf`; zelf voeg je er een toe met **Nog een stem**. Hebben jullie aparte partijen voor solocornet 1 tot en met 4, maak dan bij Instellingen → Stemmen ook vier stemmen: `Solocornet 1`, `Solocornet 2` enzovoort.
 
 Sneller gaat het met een zip: kies bij Bladmuziek **Uit zip of pdf's** en dan een zip met alle partijen van één stuk, of losse pdf's.
 
@@ -126,7 +126,7 @@ Bij veel bestanden wacht Dirigo af en toe een paar tellen op de server en gaat d
 ### Programma's en leden
 
 1. Kies bij Instellingen → **Stemmen** bij elke stem de sectie. Leden zien dan vanzelf de partijen van hun eigen sectie bovenaan. Dat werkt voor secties die aan een Socie-groep zijn gekoppeld, bij Instellingen → Secties.
-2. Speelt iemand een vaste stem, kies die dan bij Instellingen → **Stemmen per lid**. Die gaat voor de sectie. Het vinkje "Zonder eigen partij" laat zien wie nog geen sectie of stem heeft; zo iemand ziet alle partijen.
+2. Speelt iemand een vaste stem, kies die dan bij Instellingen → **Stemmen per lid**, of bij Gebruikers op de pagina van die persoon. Die gaat voor de sectie. Het vinkje "Zonder eigen partij" laat zien wie nog geen sectie of stem heeft; zo iemand ziet alle partijen.
 3. Maak bij Bladmuziek → **Programma's** een programma en zet de stukken op volgorde. Een nieuw programma is een concept en dat zien leden nooit. Zet je het op Huidig, dan staat het meteen bij Mijn muziek. Er mogen meer programma's tegelijk huidig zijn.
 4. Na het concert zet je het programma op Afgelopen.
 
