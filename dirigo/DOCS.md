@@ -130,6 +130,8 @@ Bij veel bestanden wacht Dirigo af en toe een paar tellen op de server en gaat d
 3. Maak bij Bladmuziek → **Programma's** een programma en zet de stukken op volgorde. Een nieuw programma is een concept en dat zien leden nooit. Zet je het op Huidig, dan staat het meteen bij Mijn muziek. Er mogen meer programma's tegelijk huidig zijn.
 4. Na het concert zet je het programma op Afgelopen.
 
+Met **Naar muziekapp** (of het icoon met het pijltje) zet een lid een partij in een bladmuziekapp op de telefoon of tablet, zoals MobileSheets of forScore. Kies in het deelmenu de app; staat die er niet bij, kijk dan bij Meer. Vraagt Dirigo om nog een keer te tikken, dan staat het bestand klaar. Wijzig je later een partij in Dirigo, dan verandert het bestand in de muziekapp niet mee.
+
 Een applicatiebeheerder kiest bij Instellingen → Vereniging, onder Bladmuziek, wat leden zien:
 
 - **Alleen het huidige programma:** zo begint het.

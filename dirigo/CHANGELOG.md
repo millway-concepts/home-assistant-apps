@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.34.0
+
+- Nieuw bij Mijn muziek: **Naar muziekapp**. Daarmee zet je een partij in een bladmuziekapp op je telefoon of tablet, zoals MobileSheets of forScore. Het bestand krijgt een duidelijke naam, bijvoorbeeld `Finlandia - 2e cornet.pdf`.
+- Bij een grote pdf vraagt Dirigo soms om nog een keer te tikken: het bestand staat dan klaar.
+- De knop staat er alleen als je browser bestanden kan delen. Lukt dat niet, dan open je de partij zoals je gewend bent.
+
 ## 0.33.0
 
 - De mails tonen nu bovenaan het logo en de naam van jullie orkest, en onderaan het logo van Dirigo. Zonder eigen logo staat bovenaan het Dirigo-icoon. Sommige mailprogramma's tonen afbeeldingen pas als je dat toestaat; de mail is dan nog steeds te lezen.
