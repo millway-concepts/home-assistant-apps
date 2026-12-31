@@ -37,7 +37,7 @@ Wat er nieuw is, lees je in de changelog bij de update.
 1. Start de app en open het logboek. PocketBase toont een link om de eerste superuser aan te maken; vervang daarin het adres door `http://<ip-van-home-assistant>:8200`.
 2. In het beheer (`/_/`) onder *Settings*:
    - *Application*: zet de **Application URL** op het publieke `https`-adres (gebruikt in mails, ook voor de inlogknop, en bij het versturen van berichten naar telefoons).
-   - *Mail settings*: vul de SMTP-gegevens en het afzenderadres in (nodig voor inlogcodes en herinneringen). De teksten van de inlogmail en de mail over een nieuw toestel staan in Dirigo zelf; wat je daarvoor in de collectie `users` invult, gebruikt PocketBase alleen als de opmaak van Dirigo mislukt.
+   - *Mail settings*: vul de SMTP-gegevens en het afzenderadres in (nodig voor inlogcodes en herinneringen). De teksten van de inlogmail en de mail over een nieuw toestel staan in Dirigo zelf; wat je daarvoor in de collectie `users` invult, gebruikt PocketBase alleen als de opmaak van Dirigo mislukt. De logo's in de mails komen van de Application URL; die moet dus van buitenaf bereikbaar zijn.
    - *Application → User IP proxy headers*: stel `X-Forwarded-For` in, zodat PocketBase het echte IP-adres achter Nginx Proxy Manager ziet.
    - Zet de app pas open voor internet als je het beheer hebt afgeschermd, zie [Beheer afschermen](#beheer-afschermen).
 3. Draai de eerste ledensync: in het beheer of met `POST /api/app/socie-sync` als superuser.

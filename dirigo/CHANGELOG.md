@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.33.0
+
+- De mails tonen nu bovenaan het logo en de naam van jullie orkest, en onderaan het logo van Dirigo. Zonder eigen logo staat bovenaan het Dirigo-icoon. Sommige mailprogramma's tonen afbeeldingen pas als je dat toestaat; de mail is dan nog steeds te lezen.
+- Opgelost: wie op de beheerpagina van PocketBase inlogde vanaf een nieuw toestel, kreeg daarover een Engelse mail zonder opmaak. Die is nu in het Nederlands en in dezelfde opmaak.
+
 ## 0.32.0
 
 - De stem van een opgeslagen partij kun je nu wijzigen: tik bij het stuk op het potlood. Verwijderen en opnieuw toevoegen hoeft niet meer.
