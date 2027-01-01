@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.35.1
+
+- Mijn muziek: heb je meer eigen partijen, dan staan die op de telefoon netjes onder elkaar, met het icoon voor Naar muziekapp rechts.
+- De uitleg over Naar muziekapp toont nu het icoon van de knop.
+- "Ophalen…" verdwijnt zodra het deelmenu opent, dus de knoppen verspringen dan niet meer.
+
 ## 0.35.0
 
 - Leden krijgen een pushbericht zodra een programma op **Huidig** staat en er stukken in zitten: "Er staat nieuwe bladmuziek klaar". Een tik opent Mijn muziek. De naam van het programma staat er niet in.
