@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.35.0
+
+- Leden krijgen een pushbericht zodra een programma op **Huidig** staat en er stukken in zitten: "Er staat nieuwe bladmuziek klaar". Een tik opent Mijn muziek. De naam van het programma staat er niet in.
+- Later iets toegevoegd of gewijzigd? Met **Leden bericht sturen** bij het programma stuur je nog een bericht, hoogstens één keer per tien minuten.
+- Leden die op geen enkel toestel berichten hebben aangezet, krijgen de volgende ochtend om 07:00 een mail met de programma's en een knop naar Mijn muziek. Hoogstens één per dag, en niet als er dan niets meer klaarstaat.
+- Berichten zet een lid zelf aan, via de eigen naam → Berichten op dit toestel. Wie dat al had gedaan voor meldingen, krijgt nu ook berichten over bladmuziek. Zelf krijg je geen bericht over wat je zelf klaarzet.
+- De geïnstalleerde app toont bij het openen een laadscherm met het logo van Dirigo en "a millway concept", tot het eerste scherm er is.
+- Deze update past de database aan. Maak eerst een back-up. Over programma's die nu al op Huidig staan, gaat geen bericht uit.
+
 ## 0.34.0
 
 - Nieuw bij Mijn muziek: **Naar muziekapp**. Daarmee zet je een partij in een bladmuziekapp op je telefoon of tablet, zoals MobileSheets of forScore. Het bestand krijgt een duidelijke naam, bijvoorbeeld `Finlandia - 2e cornet.pdf`.

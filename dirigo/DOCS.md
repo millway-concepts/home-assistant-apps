@@ -54,9 +54,10 @@ Verdwijnt de laatste applicatiebeheerder uit Socie, dan schakelt de ledensync da
 Dirigo kan een bericht sturen naar een telefoon, tablet of computer:
 
 - instrumentbeheerders bij een nieuwe melding en bij een verzoek om een melding in te trekken;
-- een lid als een beheerder reageert op de melding of de status wijzigt.
+- een lid als een beheerder reageert op de melding of de status wijzigt;
+- alle leden als er nieuwe bladmuziek klaarstaat. Wie geen berichten heeft aangezet, krijgt daarover de volgende ochtend een mail.
 
-Over wat je zelf doet, krijg je geen bericht. Een bericht kan ongeveer een minuut op zich laten wachten. Het is een extra: de dagelijkse mail en de schermen in de app blijven zoals ze zijn. Op het vergrendelscherm staan alleen een titel en het instrument (nummer en soort), nooit een naam, omschrijving, reactie of reden.
+Over wat je zelf doet, krijg je geen bericht. Een bericht kan ongeveer een minuut op zich laten wachten. Het is een extra: de dagelijkse mail en de schermen in de app blijven zoals ze zijn. Op het vergrendelscherm staan alleen een titel en bij een melding het instrument (nummer en soort), nooit een naam, omschrijving, reactie of reden.
 
 ### Aanzetten
 
@@ -128,6 +129,7 @@ Bij veel bestanden wacht Dirigo af en toe een paar tellen op de server en gaat d
 1. Kies bij Instellingen → **Stemmen** bij elke stem de sectie. Leden zien dan vanzelf de partijen van hun eigen sectie bovenaan. Dat werkt voor secties die aan een Socie-groep zijn gekoppeld, bij Instellingen → Secties.
 2. Speelt iemand een vaste stem, kies die dan bij Instellingen → **Stemmen per lid**, of bij Gebruikers op de pagina van die persoon. Die gaat voor de sectie. Het vinkje "Zonder eigen partij" laat zien wie nog geen sectie of stem heeft; zo iemand ziet alle partijen.
 3. Maak bij Bladmuziek → **Programma's** een programma en zet de stukken op volgorde. Een nieuw programma is een concept en dat zien leden nooit. Zet je het op Huidig, dan staat het meteen bij Mijn muziek. Er mogen meer programma's tegelijk huidig zijn.
+   Leden die berichten hebben aangezet, krijgen dan een pushbericht, zie [Berichten op de telefoon](#berichten-op-de-telefoon). Alle andere actieve leden krijgen de volgende ochtend om 07:00 een mail. Voeg je later iets toe, dan gaat er niet vanzelf een bericht uit; dat doe je met **Leden bericht sturen** bij het programma.
 4. Na het concert zet je het programma op Afgelopen.
 
 Met **Naar muziekapp** (of het icoon met het pijltje) zet een lid een partij in een bladmuziekapp op de telefoon of tablet, zoals MobileSheets of forScore. Kies in het deelmenu de app; staat die er niet bij, kijk dan bij Meer. Vraagt Dirigo om nog een keer te tikken, dan staat het bestand klaar. Wijzig je later een partij in Dirigo, dan verandert het bestand in de muziekapp niet mee.
