@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.36.1
+
+- De inlogmail heet nu "Je verificatiecode voor Dirigo" en de code staat direct bovenaan. Zo is de kans groter dat Gmail de code herkent en er een knop bij zet om hem te kopiëren.
+- Opgelost: **Als app installeren** ontbrak in het gebruikersmenu voor wie al was ingelogd. Het punt staat er alleen in de browser, op een toestel waar Dirigo nog niet is geïnstalleerd.
+- Had je Dirigo al als app op Android, dan kan het een paar dagen duren voor de snelkoppelingen er zijn: Chrome werkt een geïnstalleerde app bij als die dicht is, en de telefoon aan de lader en op wifi zit.
+
 ## 0.36.0
 
 - Deze update past de database aan. Maak eerst een back-up.
