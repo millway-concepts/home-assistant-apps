@@ -41,9 +41,9 @@ Wat er nieuw is, lees je in de changelog bij de update.
    - *Application → User IP proxy headers*: stel `X-Forwarded-For` in, zodat PocketBase het echte IP-adres achter Nginx Proxy Manager ziet.
    - Zet de app pas open voor internet als je het beheer hebt afgeschermd, zie [Beheer afschermen](#beheer-afschermen).
 3. Draai de eerste ledensync: in het beheer of met `POST /api/app/socie-sync` als superuser.
-4. Elk actief lid uit Socie kan inloggen, ziet de eigen geleende instrumenten en die de eigen sectie deelt, kan daar een probleem voor melden en ziet bij Mijn muziek het huidige programma. Rollen geven meer en zijn te combineren: `applicatiebeheerder` (gebruikers, rollen, secties en de instellingen onder Vereniging), `instrumentbeheerder` (instrumenten, uitleningen, onderhoud en meldingen), `bladmuziekbeheerder` (stukken, partijen, programma's en stemmen) en `bestuur` (de instrumenten en de bladmuziek inzien). Geef in de collectie `users`, bij `manual_roles`, de eerste persoon zelf een rol, met in elk geval `applicatiebeheerder`. Het veld `roles` rekent Dirigo zelf uit; wijzig je dat, dan krijg je een foutmelding. Daarna stelt een applicatiebeheerder rollen in de app in, bij Instellingen → Gebruikers. Wijs er het liefst twee aan. Ieder lid heeft in Socie een eigen e-mailadres nodig: delen twee leden een adres, dan kan er maar één inloggen.
-5. Deelt een sectie instrumenten, zoals het slagwerk? Maak er in Socie een groep voor en zet de leden erin. Na de volgende ledensync (elk uur) maakt een applicatiebeheerder in de app de sectie aan, bij Instellingen → Secties, en kiest die groep. Dirigo kan ook secties voorstellen die bij jullie soort orkest horen; dat soort kies je bij Instellingen → Vereniging. Een instrumentbeheerder kiest daarna bij elk instrument onder "Gedeeld door" de sectie.
-6. Stel bij Instellingen → Vereniging de naam van het orkest in en kies eventueel een logo. Zijn het bestuur, de instrumentencommissie of de beheerders van de bladmuziek ook groepen in Socie, koppel die daar dan aan de rol Bestuur, Instrumentbeheerder of Bladmuziekbeheerder. Leden van de groep krijgen de rol, en verliezen die als ze de groep verlaten. Een rol die je met de hand hebt gegeven, blijft. Houdt iemand daardoor geen rol voor de instrumenten over, dan gaat het vinkje voor herinneringen uit; komt de rol terug, dan moet je het opnieuw aanzetten. Applicatiebeheerder komt nooit uit een groep.
+4. Elk actief lid uit Socie kan inloggen, ziet de eigen geleende instrumenten en die de eigen sectie deelt, kan daar een probleem voor melden en ziet bij Mijn muziek het huidige programma. Rollen geven meer en zijn te combineren: `applicatiebeheerder` (gebruikers, rollen, secties en de algemene instellingen), `instrumentbeheerder` (instrumenten, uitleningen, onderhoud en meldingen), `bladmuziekbeheerder` (stukken, partijen, programma's en stemmen) en `bestuur` (de instrumenten en de bladmuziek inzien). Geef in de collectie `users`, bij `manual_roles`, de eerste persoon zelf een rol, met in elk geval `applicatiebeheerder`. Het veld `roles` rekent Dirigo zelf uit; wijzig je dat, dan krijg je een foutmelding. Daarna stelt een applicatiebeheerder rollen in de app in, bij Instellingen → Leden. Wijs er het liefst twee aan. Ieder lid heeft in Socie een eigen e-mailadres nodig: delen twee leden een adres, dan kan er maar één inloggen.
+5. Deelt een sectie instrumenten, zoals het slagwerk? Maak er in Socie een groep voor en zet de leden erin. Na de volgende ledensync (elk uur) maakt een applicatiebeheerder in de app de sectie aan, bij Instellingen → Leden → Secties, en kiest die groep. Dirigo kan ook secties voorstellen die bij jullie soort orkest horen; dat soort kies je bij Instellingen → Algemeen. Een instrumentbeheerder kiest daarna bij elk instrument onder "Gedeeld door" de sectie.
+6. Stel bij Instellingen → Algemeen de naam van het orkest in en kies eventueel een logo. Zijn het bestuur, de instrumentencommissie of de beheerders van de bladmuziek ook groepen in Socie, koppel die dan bij Instellingen → Leden → **Rollen uit Socie** aan de rol Bestuur, Instrumentbeheerder of Bladmuziekbeheerder. Leden van de groep krijgen de rol, en verliezen die als ze de groep verlaten. Een rol die je met de hand hebt gegeven, blijft. Houdt iemand daardoor geen rol voor de instrumenten over, dan gaat het vinkje voor herinneringen uit; komt de rol terug, dan moet je het opnieuw aanzetten. Applicatiebeheerder komt nooit uit een groep.
 
 ### Geen applicatiebeheerder meer?
 
@@ -67,13 +67,15 @@ Iedereen doet dit zelf, op elk toestel apart:
 2. Tik op **Aanzetten** en geef toestemming als het toestel daarom vraagt.
 3. Tik op **Proefbericht sturen** om te controleren of het aankomt.
 
+Een instrumentbeheerder ziet daarna op het app-icoon ook hoeveel meldingen er open staan, als Dirigo als app is geïnstalleerd op een iPhone, iPad of computer. Android kent zo'n teller niet. Handelt een ander een melding af, dan klopt de teller weer zodra je Dirigo opent.
+
 Uitzetten kan op hetzelfde scherm. Uitloggen zet de berichten op dat toestel ook uit, net als inloggen door iemand anders. Per persoon werken hoogstens 10 toestellen; komt er een bij, dan vervalt het toestel dat het langst niet is gebruikt.
 
 ### iPhone en iPad
 
 Hier werkt het alleen vanaf het beginscherm, met iOS of iPadOS 16.4 of nieuwer:
 
-1. Open Dirigo in Safari en tik op de deelknop.
+1. Open Dirigo in Safari en tik op de deelknop. Zie je die niet, tik dan eerst op de drie puntjes.
 2. Kies **Zet op beginscherm**.
 3. Open Dirigo vanaf het beginscherm, log opnieuw in en zet daar de berichten aan.
 
@@ -95,7 +97,7 @@ Instrumentbeheerders en bestuur vinden onder Instrumenten → **Rapportages** va
 | Uitlening | Wie heeft wat, Leningen per jaar, Niet gebruikt, Afspraken, Achteruitgang |
 | Onderhoud en meldingen | Gepland onderhoud, Zonder planning, Onderhoudskosten, Meldingen |
 
-Bij een rapport over een periode kies je bovenaan het jaar; bij Gepland onderhoud ook de komende 12 maanden. Met **Afdrukken** druk je het rapport af via de browser of bewaar je het als pdf, met een kop met het logo en de naam uit Instellingen → Vereniging. Met **Exporteren** bewaar je een tabel als CSV.
+Bij een rapport over een periode kies je bovenaan het jaar; bij Gepland onderhoud ook de komende 12 maanden. Met **Afdrukken** druk je het rapport af via de browser of bewaar je het als pdf, met een kop met het logo en de naam uit Instellingen → Algemeen. Met **Exporteren** bewaar je een tabel als CSV.
 
 De Inventarislijst per plek, Wie heeft wat en Afspraken bevatten namen van leners en zijn alleen voor intern gebruik. Let daar ook op bij het doorsturen van een afdruk of bestand.
 
@@ -111,10 +113,10 @@ De Inventarislijst per plek, Wie heeft wat en Afspraken bevatten namen van lener
 
 Een bladmuziekbeheerder legt hier alle stukken vast, met de partituur en de partijen als pdf. Het bestuur kan zoeken en openen. Leden zien bij Mijn muziek de stukken uit het huidige programma, zie [Programma's en leden](#programmas-en-leden).
 
-1. Geef iemand de rol **Bladmuziekbeheerder**, bij Instellingen → Gebruikers, of koppel een Socie-groep aan die rol bij Instellingen → Vereniging.
-2. Loop bij Instellingen → **Stemmen** de lijst na. Die begint met de stemmen van een brassband; de volgorde bepaalt hoe de partijen bij een stuk staan. Een stem die in gebruik is, kun je niet verwijderen.
+1. Geef iemand de rol **Bladmuziekbeheerder**, bij Instellingen → Leden, of koppel een Socie-groep aan die rol onder **Rollen uit Socie**.
+2. Loop bij Instellingen → Bladmuziek → **Stemmen** de lijst na. Die begint met de stemmen van een brassband; de volgorde bepaalt hoe de partijen bij een stuk staan. Een stem die in gebruik is, kun je niet verwijderen.
 3. Kies **Nieuw stuk**. Alleen de titel is verplicht. Bij componist, arrangeur en uitgever stelt Dirigo namen voor die je eerder hebt ingevuld.
-4. Kies meer pdf's tegelijk, hoogstens 20 MB per bestand. Dirigo stelt een stem voor op basis van de bestandsnaam. Bestanden zonder herkende stem staan bovenaan; opslaan kan pas als elk bestand een stem heeft. Een verkeerde stem herstel je later met het potlood bij het stuk. Eén pdf kan voor meer stemmen zijn, zoals slagwerk 1 en 2 samen. Dirigo haalt dat uit namen als `Solo Cornet 4 & Repiano.pdf`; zelf voeg je er een toe met **Nog een stem**. Hebben jullie aparte partijen voor solocornet 1 tot en met 4, maak dan bij Instellingen → Stemmen ook vier stemmen: `Solocornet 1`, `Solocornet 2` enzovoort.
+4. Kies meer pdf's tegelijk, hoogstens 20 MB per bestand. Dirigo stelt een stem voor op basis van de bestandsnaam. Bestanden zonder herkende stem staan bovenaan; opslaan kan pas als elk bestand een stem heeft. Een verkeerde stem herstel je later met het potlood bij het stuk. Eén pdf kan voor meer stemmen zijn, zoals slagwerk 1 en 2 samen. Dirigo haalt dat uit namen als `Solo Cornet 4 & Repiano.pdf`; zelf voeg je er een toe met **Nog een stem**. Hebben jullie aparte partijen voor solocornet 1 tot en met 4, maak dan bij Instellingen → Bladmuziek → Stemmen ook vier stemmen: `Solocornet 1`, `Solocornet 2` enzovoort.
 
 Sneller gaat het met een zip: kies bij Bladmuziek **Uit zip of pdf's** en dan een zip met alle partijen van één stuk, of losse pdf's.
 
@@ -126,15 +128,15 @@ Bij veel bestanden wacht Dirigo af en toe een paar tellen op de server en gaat d
 
 ### Programma's en leden
 
-1. Kies bij Instellingen → **Stemmen** bij elke stem de sectie. Leden zien dan vanzelf de partijen van hun eigen sectie bovenaan. Dat werkt voor secties die aan een Socie-groep zijn gekoppeld, bij Instellingen → Secties.
-2. Speelt iemand een vaste stem, kies die dan bij Instellingen → **Stemmen per lid**, of bij Gebruikers op de pagina van die persoon. Die gaat voor de sectie. Het vinkje "Zonder eigen partij" laat zien wie nog geen sectie of stem heeft; zo iemand ziet alle partijen.
+1. Kies bij Instellingen → Bladmuziek → **Stemmen** bij elke stem de sectie. Leden zien dan vanzelf de partijen van hun eigen sectie bovenaan. Dat werkt voor secties die aan een Socie-groep zijn gekoppeld, bij Instellingen → Leden → Secties.
+2. Speelt iemand een vaste stem, kies die dan bij Instellingen → Bladmuziek → **Stemmen per lid**, of bij Gebruikers op de pagina van die persoon. Die gaat voor de sectie. Het vinkje "Zonder eigen partij" laat zien wie nog geen sectie of stem heeft; zo iemand ziet alle partijen.
 3. Maak bij Bladmuziek → **Programma's** een programma en zet de stukken op volgorde. Een nieuw programma is een concept en dat zien leden nooit. Zet je het op Huidig, dan staat het meteen bij Mijn muziek. Er mogen meer programma's tegelijk huidig zijn.
    Leden die berichten hebben aangezet, krijgen dan een pushbericht, zie [Berichten op de telefoon](#berichten-op-de-telefoon). Alle andere actieve leden krijgen de volgende ochtend om 07:00 een mail. Voeg je later iets toe, dan gaat er niet vanzelf een bericht uit; dat doe je met **Leden bericht sturen** bij het programma.
-4. Na het concert zet je het programma op Afgelopen.
+4. Vul bij het programma de datum in, of meer datums als jullie het vaker uitvoeren. De dag na de laatste datum gaat het vanzelf naar Afgelopen. Komt er later een uitvoering bij, voeg dan een datum toe: het staat meteen weer klaar. Leden krijgen daar geen bericht over; dat stuur je zelf met de knop. Een programma zonder datum zet je met de hand op Afgelopen.
 
 Met **Naar muziekapp** (of het icoon met het pijltje) zet een lid een partij in een bladmuziekapp op de telefoon of tablet, zoals MobileSheets of forScore. Kies in het deelmenu de app; staat die er niet bij, kijk dan bij Meer. Vraagt Dirigo om nog een keer te tikken, dan staat het bestand klaar. Wijzig je later een partij in Dirigo, dan verandert het bestand in de muziekapp niet mee.
 
-Een applicatiebeheerder kiest bij Instellingen → Vereniging, onder Bladmuziek, wat leden zien:
+Een applicatiebeheerder kiest bij Instellingen → Bladmuziek → **Wat leden zien**:
 
 - **Alleen het huidige programma:** zo begint het.
 - **Alle programma's:** ook de afgelopen programma's.

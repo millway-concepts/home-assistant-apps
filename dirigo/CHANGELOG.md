@@ -1,5 +1,20 @@
 # Changelog
 
+## 0.36.0
+
+- Deze update past de database aan. Maak eerst een back-up.
+- **Nieuw menu:** alles van jezelf staat bij elkaar onder **Mijn**. Op de computer klappen de onderdelen in en uit, op de telefoon blijft het submenu in beeld.
+- **Instellingen** zijn per onderwerp gegroepeerd: Algemeen (voorheen Vereniging), Leden, Instrumenten en Bladmuziek. Rollen uit Socie staat bij Leden, Wat leden zien bij Bladmuziek.
+- Op elk detail- en bewerkscherm zie je waar je bent, met een weg terug. Je filters in de lijst blijven staan.
+- **Verwijderen** staat overal bovenaan. Op de telefoon zit het achter de knop met drie puntjes.
+- **Dashboard:** wat actie vraagt staat vooraan. Met **Tegels kiezen** bepaal je per toestel wat je ziet.
+- **Programma's** kunnen meer datums hebben. De dag na de laatste datum gaat een programma vanzelf naar Afgelopen; zonder datum doe je dat zelf. Let op: programma's die nu op Huidig staan met een datum in het verleden, gaan binnen een uur na de update naar Afgelopen. Met een nieuwe datum staan ze weer klaar.
+- **Als app installeren** staat in het gebruikersmenu, als je browser dat kan. Op een iPhone of iPad zie je daar de stappen.
+- Lang drukken op het app-icoon opent op Android direct Mijn muziek, Mijn instrumenten of Mijn meldingen; op een computer met de rechtermuisknop.
+- Instrumentbeheerders zien op het app-icoon hoeveel meldingen er open staan, op een computer en, met berichten aan, op een iPhone of iPad. Android kent zo'n teller niet.
+- Tabellen passen op de telefoon: je hoeft niet meer opzij te schuiven. Bij rapporten blijft de eerste kolom staan tijdens het schuiven.
+- Opgelost: een partij met meer stemmen viel op de telefoon uit elkaar.
+
 ## 0.35.1
 
 - Mijn muziek: heb je meer eigen partijen, dan staan die op de telefoon netjes onder elkaar, met het icoon voor Naar muziekapp rechts.
