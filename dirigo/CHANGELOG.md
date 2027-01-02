@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.36.2
+
+- De inlogcode heeft nu 6 cijfers in plaats van 8. Na een paar foute pogingen werkt een code niet meer; vraag dan een nieuwe aan.
+- In de inlogmail staat ook de Engelse term "verification code". Zo herkent Gmail de code hopelijk en zet het er een knop bij om hem te kopiëren.
+- Deze update past een instelling in de database aan. Maak eerst een back-up.
+
 ## 0.36.1
 
 - De inlogmail heet nu "Je verificatiecode voor Dirigo" en de code staat direct bovenaan. Zo is de kans groter dat Gmail de code herkent en er een knop bij zet om hem te kopiëren.
